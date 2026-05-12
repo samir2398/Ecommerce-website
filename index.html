@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="images/images.png" type="image/x-icon">
+    <title>E-Commerce Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header>
+
+        <h1>MyShop</h1>
+        <div class="cart">
+            🛒 Cart: <span id="cart-count">0</span>
+        </div>
+    </header>
+
+<section class="products">
+        <div class="product">
+        <img src="images/applewatchwebp.webp" alt="">
+        <h3>Smart Watch</h3>
+        <p>₹50856</p>
+        <button onclick="addToCart(50856)">Add to Cart</button>
+        <button onclick="removeFromCart(50856)">Remove</button>
+    </div>
+
+    <div class="product">
+
+        <img src="images/iphone.avif" alt="">
+        <h3>Mobile Phones</h3>
+        <p>₹160848</p>
+        <button onclick="addToCart(160848)">Add to Cart</button>
+        <button onclick="removeFromCart(160848)">Remove</button>
+    </div>
+
+
+    <div class="product">
+
+        <img class= "image" src="images/headphone.webp" alt="">
+        <h3>HeadPhones</h3>
+        <p>₹67200</p>
+        <button onclick="addToCart(67200)">Add to Cart</button>
+        <button onclick="removeFromCart(67200)">Remove</button>
+
+    </div>
+
+</section>
+
+
+    <footer>
+
+        <h2>Total Amount: ₹<span id="total">0</span></h2>
+    </footer>
+
+ <footer class="samir">
+         <p>Copyright ©️ 2026 E-Commerce  Samir Ansary </p> 
+    <img src="images/dubai-img.jpeg" alt="dubai"><span>Dubai United Arab Emirates</span>
+ </footer>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
